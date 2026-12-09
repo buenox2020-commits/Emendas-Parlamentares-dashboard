@@ -25,4 +25,11 @@ Aplicar conhecimentos em análise de dados, tratamento de informações e criaç
 
 ## 👨‍💻 Autor
 Projeto desenvolvido como parte do meu aprendizado em análise de dados e Power BI.
+<img width="1320" height="817" alt="image" src="https://github.com/user-attachments/assets/b36d384b-cd8c-4dba-911b-6dfd6e068dd4" />
+
+
+
+<img width="1313" height="815" alt="image" src="https://github.com/user-attachments/assets/a92c1a2a-61a0-41a6-9856-c60123502275" />
+
+
 
